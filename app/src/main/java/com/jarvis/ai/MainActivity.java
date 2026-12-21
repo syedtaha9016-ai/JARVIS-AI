@@ -43,7 +43,7 @@ public class MainActivity extends Activity {
 
     // Render backend URL milne ke baad yahan asli URL lagayenge.
     private static final String API_URL =
-            "https://YOUR-RENDER-SERVICE.onrender.com/chat";
+            "https://jarvis-ai-mrri.onrender.com/chat";
 
     private WebView webView;
     private SpeechRecognizer recognizer;
